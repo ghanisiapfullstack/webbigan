@@ -3,53 +3,14 @@ import { Container } from "@/components/ui/Container";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { PortfolioGrid } from "@/components/portfolio/PortfolioGrid";
 import { PortfolioFilters } from "@/components/portfolio/PortfolioFilters";
-import { client } from "@/lib/sanity";
+import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Portfolio - Webbigan",
   description: "Lihat semua project yang sudah kami kerjakan. Landing Page, Company Profile, dan Custom Development.",
 };
 
-export const revalidate = 60; // Revalidate every 60 seconds
-
-async function getProjects() {
-  const query = `*[_type == "project"] | order(order asc) {
-    _id,
-    title,
-    category,
-    type,
-    description,
-    "image": image.asset->url,
-    liveUrl,
-    portfolioUrl,
-    order,
-    featured
-  }`;
-
-  try {
-    const projects = await client.fetch(query);
-    return projects;
-  } catch (error) {
-    console.error('Error fetching projects:', error);
-    return [];
-  }
-}
-
 export default async function PortfolioPage() {
-  const sanityProjects = await getProjects();
-
-  // Transform Sanity data to match existing Project type
-  const projects = sanityProjects.map((project: any) => ({
-    id: project._id,
-    title: project.title,
-    category: project.category,
-    type: project.type,
-    description: project.description,
-    image: project.image,
-    liveUrl: project.liveUrl,
-    portfolioUrl: project.portfolioUrl,
-  }));
-
   return (
     <main className="min-h-screen bg-white">
       {/* Hero Section */}
@@ -81,13 +42,7 @@ export default async function PortfolioPage() {
       {/* Projects Grid */}
       <section className="bg-white py-16">
         <Container>
-          {projects.length === 0 ? (
-            <div className="text-center text-gray-500">
-              <p className="text-lg">No projects yet. Add projects in Sanity Studio at /studio</p>
-            </div>
-          ) : (
-            <PortfolioGrid projects={projects} />
-          )}
+          <PortfolioGrid projects={projects} />
         </Container>
       </section>
 
