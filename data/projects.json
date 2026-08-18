@@ -1,0 +1,42 @@
+[
+    {
+        "id": "1",
+        "title": "Tjangkir Kopi",
+        "category": "Local Business",
+        "type": "Landing Page",
+        "description": "Coffee shop lokal yang cuma andal Instagram, sekarang punya halaman untuk\n brand story, menu, dan lokasi.",
+        "image": "\/storage\/projects\/01M0AS93F9HE5BZFBNN4JJRWWS.webp",
+        "liveUrl": "https:\/\/tjangkir-kopi-app.vercel.app\/",
+        "portfolioUrl": "https:\/\/byghani.com\/tjangkir-kopi"
+    },
+    {
+        "id": "2",
+        "title": "Studio-wo",
+        "category": "Creative Studio",
+        "type": "Company Profile",
+        "description": "Studio kreatif tanpa web proper, sekarang punya portfolio dan identitas\n visual yang solid.",
+        "image": "\/storage\/projects\/01M0AT3Z27XH7Z9VBRRTF2DPSV.webp",
+        "liveUrl": "https:\/\/studio-wo.vercel.app\/",
+        "portfolioUrl": "https:\/\/byghani.com\/studio-wo"
+    },
+    {
+        "id": "3",
+        "title": "iadmin Notary",
+        "category": "Legal Services",
+        "type": "Landing Page",
+        "description": "Produk punya login tapi tidak ada landing. Sekarang punya halaman yang\n jelasin value sebelum suruh login.",
+        "image": "\/storage\/projects\/01M0AT6JSEY4SGNQEB317SGCVX.webp",
+        "liveUrl": "https:\/\/iadmin-notary-landingpages.vercel.app\/",
+        "portfolioUrl": "https:\/\/byghani.com\/iadmin"
+    },
+    {
+        "id": "4",
+        "title": "Burncup 2026",
+        "category": "Event Platform",
+        "type": "Custom \u00b7 Full-Stack",
+        "description": "Pendaftaran manual via DM, sekarang punya platform daftar, bayar, login,\n dan dashboard peserta.",
+        "image": "\/storage\/projects\/01M0AT8ZG85NFHCV58PAKFED95.webp",
+        "liveUrl": "https:\/\/burncup.com",
+        "portfolioUrl": "https:\/\/byghani.com\/burncup"
+    }
+]
