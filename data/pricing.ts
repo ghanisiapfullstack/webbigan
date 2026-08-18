@@ -42,11 +42,12 @@ export const pricingTiers: PricingTier[] = [
       { text: "Google Maps integration" },
       { text: "Image gallery" },
       { text: "Deployment & SSL" },
-      { text: "Domain 1 tahun & hosting" },
+      { text: "Domain 1 tahun" },
       { text: "2x revision" },
     ],
     specialNotes: [
-      "Domain & Hosting: Dapat disediakan secara terpisah sesuai kebutuhan client.",
+      "Hosting: Ditanggung client (Rp30-50k/bulan) atau bisa dibantu setup.",
+      "Admin Panel: Tambah Rp100k untuk kelola content sendiri.",
     ],
     ctaLabel: "Mulai dengan Standard",
     ctaMessage:
@@ -70,16 +71,17 @@ export const pricingTiers: PricingTier[] = [
       { text: "WhatsApp integration" },
       { text: "Instagram / social media integration" },
       { text: "Google Maps integration" },
-      { text: "Domain 1 tahun & hosting" },
+      { text: "Domain 1 tahun" },
       { text: "SSL / HTTPS & Deployment" },
       {
         text: "Basic business email setup",
-        note: "Setup email bisnis menggunakan domain client. Jumlah mailbox dan provider disesuaikan kebutuhan (Contoh: info@domainclient.com, hello@domainclient.com).",
+        note: "Setup email bisnis menggunakan domain client. Jumlah mailbox dan provider disesuaikan kebutuhan (Contoh: info@domainclient.com).",
       },
       { text: "2x revision" },
     ],
     specialNotes: [
-      "Business Email: Basic business email setup menggunakan domain client. Jumlah mailbox dan provider email disesuaikan dengan kebutuhan client (Contoh: info@domainclient.com, hello@domainclient.com).",
+      "Hosting: Ditanggung client (Rp30-50k/bulan) atau bisa dibantu setup.",
+      "Admin Panel: Tambah Rp100k untuk kelola content sendiri.",
     ],
     ctaLabel: "Mulai dengan Professional",
     ctaMessage:
@@ -88,6 +90,11 @@ export const pricingTiers: PricingTier[] = [
 ];
 
 export const additionalFees: AdditionalFee[] = [
+  {
+    label: "Admin Panel",
+    price: "+Rp100.000",
+    note: "Kelola content sendiri",
+  },
   {
     label: "Extra Revisi",
     price: "Rp200.000 / round",
@@ -100,4 +107,4 @@ export const additionalFees: AdditionalFee[] = [
 ];
 
 export const pricingNote =
-  "Jika ada penambahan di luar jatah revisi atau scope awal, akan dikenakan biaya tambahan di atas.";
+  "Hosting ditanggung client (Rp30-50k/bulan). Admin panel opsional +Rp100k. Jika ada penambahan di luar jatah revisi atau scope awal, akan dikenakan biaya tambahan di atas.";
