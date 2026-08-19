@@ -12,7 +12,7 @@ import { siteConfig } from "@/data/site";
 const trustBadges = [
   "4+ project live",
   "Landing Page & Compro",
-  "Affordable · Mobile-first",
+  "Custom Design · Mobile-first",
 ];
 
 const containerVariants = {

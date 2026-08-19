@@ -6,7 +6,7 @@ import { siteConfig } from "@/data/site";
 const stats = [
   { value: "4+", label: "Project Selesai" },
   { value: "2", label: "Layanan Utama" },
-  { value: "100%", label: "Mobile-first" },
+  { value: "100%", label: "Custom Design · Mobile-first" },
 ];
 
 export function About() {
