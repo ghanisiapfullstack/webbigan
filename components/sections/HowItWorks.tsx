@@ -56,7 +56,7 @@ function PackagePreview() {
       <div className="flex flex-col gap-3 p-5">
         <div className="flex items-center justify-between rounded-[10px] border border-[#b9bbc6] px-4 py-4 transition-colors hover:border-[#ff5900]">
           <span className="text-[15px] font-medium text-[#000000]">Standard</span>
-          <span className="text-[15px] font-semibold text-[#000000]">Rp1.500.000</span>
+          
         </div>
         <div className="flex items-center justify-between rounded-[10px] border-2 border-[#ff5900] bg-[#fff8f5] px-4 py-4">
           <div className="flex items-center gap-2">
@@ -65,7 +65,6 @@ function PackagePreview() {
               Populer
             </span>
           </div>
-          <span className="text-[15px] font-semibold text-[#000000]">Rp2.000.000</span>
         </div>
       </div>
     </div>
