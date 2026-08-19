@@ -22,7 +22,7 @@ export const projects: Project[] = [
       "Coffee shop lokal yang cuma andal Instagram, sekarang punya halaman untuk brand story, menu, dan lokasi.",
     image: "/projects/tjangkir-kopi.webp",
     liveUrl: undefined,
-    portfolioUrl: "https://www.byghani.com",
+    portfolioUrl: "https://tjangkir-kopi-app.vercel.app/",
   },
   {
     id: "studio-wo",
@@ -33,7 +33,7 @@ export const projects: Project[] = [
       "Studio kreatif tanpa web proper, sekarang punya portfolio dan identitas visual yang solid.",
     image: "/projects/studio-wo.webp",
     liveUrl: undefined,
-    portfolioUrl: "https://www.byghani.com",
+    portfolioUrl: "https://studio-wo.vercel.app/",
   },
   {
     id: "iadmin-notary",
@@ -44,7 +44,7 @@ export const projects: Project[] = [
       "Produk punya login tapi tidak ada landing. Sekarang punya halaman yang jelasin value sebelum suruh login.",
     image: "/projects/iadmin-notary.webp",
     liveUrl: undefined,
-    portfolioUrl: "https://www.byghani.com",
+    portfolioUrl: "https://iadmin-notary-landingpages.vercel.app/",
   },
   {
     id: "burncup",
@@ -55,6 +55,6 @@ export const projects: Project[] = [
       "Pendaftaran manual via DM, sekarang punya platform daftar, bayar, login, dan dashboard peserta.",
     image: "/projects/burncup.webp",
     liveUrl: undefined,
-    portfolioUrl: "https://www.byghani.com",
+    portfolioUrl: "https://www.burncup.com",
   },
 ];
