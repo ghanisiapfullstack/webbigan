@@ -30,7 +30,7 @@ export const pricingTiers: PricingTier[] = [
     subtitle: "Landing Pages",
     price: "Rp1.500.000",
     description:
-      "Cocok untuk business / studio yang membutuhkan website profesional dengan scope yang tetap efisien.",
+      "Cocok untuk business / studio yang membutuhkan Landing Pages  profesional dengan scope yang tetap efisien.",
     features: [
       { text: "Custom UI/UX" },
       { text: "Responsive desktop & mobile" },
@@ -46,8 +46,8 @@ export const pricingTiers: PricingTier[] = [
       { text: "2x revision" },
     ],
     specialNotes: [
-      "Hosting: Ditanggung client (Rp30-50k/bulan) atau bisa dibantu setup.",
-      "Admin Panel: Tambah Rp100k untuk kelola content sendiri.",
+      "Hosting dan Domain 1 Tahun ditanggung developer",
+      "Admin Panel: Tambah Rp300k untuk kelola content portfolio sendiri.",
     ],
     ctaLabel: "Mulai dengan Standard",
     ctaMessage:
@@ -80,8 +80,8 @@ export const pricingTiers: PricingTier[] = [
       { text: "2x revision" },
     ],
     specialNotes: [
-      "Hosting: Ditanggung client (Rp30-50k/bulan) atau bisa dibantu setup.",
-      "Admin Panel: Tambah Rp100k untuk kelola content sendiri.",
+      "Hosting dan Domain 1 Tahun ditanggung developer (opsional upgrade ke hosting premium)",
+      "Admin Panel: Tambah Rp300k untuk kelola content portfolio sendiri.",
     ],
     ctaLabel: "Mulai dengan Professional",
     ctaMessage:
@@ -92,8 +92,8 @@ export const pricingTiers: PricingTier[] = [
 export const additionalFees: AdditionalFee[] = [
   {
     label: "Admin Panel",
-    price: "+Rp100.000",
-    note: "Kelola content sendiri",
+    price: "+Rp300.000",
+    note: "Kelola content portfolio sendiri",
   },
   {
     label: "Extra Revisi",
@@ -101,10 +101,10 @@ export const additionalFees: AdditionalFee[] = [
   },
   {
     label: "Visual / Image Assets",
-    price: "Rp300.000 / 5 foto",
-    note: "Semisal mau nambah portfolio",
+    price: "Rp50.000 / portfolio",
+    note: "Visual / Image Assets(Semisal mau nambah portfolio) tapi tidak menggunakan admin panel Rp. 50.000 per portfolio",
   },
 ];
 
 export const pricingNote =
-  "Hosting ditanggung client (Rp30-50k/bulan). Admin panel opsional +Rp100k. Jika ada penambahan di luar jatah revisi atau scope awal, akan dikenakan biaya tambahan di atas.";
+  "Hosting dan Domain 1 Tahun ditanggung developer. Admin panel opsional +Rp300k. Jika ada penambahan di luar jatah revisi atau scope awal, akan dikenakan biaya tambahan di atas.";
