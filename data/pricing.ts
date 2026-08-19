@@ -44,7 +44,6 @@ export const pricingTiers: PricingTier[] = [
     ],
     specialNotes: [
       "Domain & hosting termasuk selama 1 tahun. Renewal tahun berikutnya mengikuti biaya provider.",
-      "Admin Panel: Tambah Rp300k untuk kelola content portfolio sendiri.",
     ],
     ctaLabel: "Mulai dengan Standard",
     ctaMessage:
@@ -78,7 +77,6 @@ export const pricingTiers: PricingTier[] = [
     ],
     specialNotes: [
       "Domain & hosting termasuk selama 1 tahun. Renewal tahun berikutnya mengikuti biaya provider.",
-      "Admin Panel: Tambah Rp300k untuk kelola content portfolio sendiri.",
     ],
     ctaLabel: "Mulai dengan Professional",
     ctaMessage:
@@ -87,11 +85,6 @@ export const pricingTiers: PricingTier[] = [
 ];
 
 export const additionalFees: AdditionalFee[] = [
-  {
-    label: "Admin Panel",
-    price: "+Rp300.000",
-    note: "Kelola content portfolio sendiri",
-  },
   {
     label: "Extra Revisi",
     price: "Rp200.000 / round",
@@ -109,4 +102,4 @@ export const additionalFees: AdditionalFee[] = [
 ];
 
 export const pricingNote =
-  "Hosting dan Domain 1 Tahun ditanggung developer. Admin panel opsional +Rp300k. Jika ada penambahan di luar jatah revisi atau scope awal, akan dikenakan biaya tambahan di atas.";
+  "Domain & hosting termasuk selama 1 tahun. Renewal tahun berikutnya mengikuti biaya provider. Jika ada penambahan di luar jatah revisi atau scope awal, akan dikenakan biaya tambahan di atas.";

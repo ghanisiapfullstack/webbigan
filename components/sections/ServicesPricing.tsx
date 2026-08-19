@@ -45,8 +45,8 @@ export function ServicesPricing() {
         <AnimatedSection as="div" className="pt-24">
           <SectionHeading
             eyebrow="Layanan & Harga"
-            title="Pilih paket yang sesuai."
-            description="Dua paket jelas. Tidak ada biaya tersembunyi. Kalau ada yang perlu disesuaikan, tinggal chat."
+            title="Simple pricing. Clear scope."
+            description="Dua paket utama untuk kebutuhan website yang berbeda. Tidak ada biaya bulanan wajib."
           />
         </AnimatedSection>
       </Container>
