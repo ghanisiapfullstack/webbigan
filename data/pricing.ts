@@ -92,7 +92,7 @@ export const additionalFees: AdditionalFee[] = [
   {
     label: "Visual Curation",
     price: "Rp250.000 / 5 photos",
-    note: "Visual / Image Assets(Semisal mau nambah portfolio) tapi tidak menggunakan admin panel Rp. 50.000 per portfolio",
+    note: "Visual / Image Assets(Semisal mau nambah portfolio) Rp. 50.000 per portfolio",
   },
     {
     label: "Additional Pages",

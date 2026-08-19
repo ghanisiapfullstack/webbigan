@@ -22,6 +22,6 @@ export const faqItems = [
   {
     question: "Apakah sudah include domain & hosting?",
     answer:
-      "Paket Standard dan Professional sudah include domain 1 tahun dan hosting (tanpa admin panel), hosting bisa disediakan terpisah sesuai kebutuhan.",
+      "Paket Standard dan Professional sudah include domain 1 tahun dan hosting, hosting bisa disediakan terpisah sesuai kebutuhan.",
   },
 ];
