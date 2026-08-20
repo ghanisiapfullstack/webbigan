@@ -8,6 +8,7 @@ import { HowItWorks } from "@/components/sections/HowItWorks";
 import { ProjectShowcase } from "@/components/sections/ProjectShowcase";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { FAQ } from "@/components/sections/FAQ";
+import { ScrollMarquee } from "@/components/sections/ScrollMarquee";
 
 export default function HomePage() {
   return (
@@ -15,6 +16,7 @@ export default function HomePage() {
       <Navbar />
       <main>
         <Hero />
+        <ScrollMarquee />
         <About />
         <WhyWebbigan />
         <HowItWorks />

@@ -3,6 +3,7 @@
 import { Check, Info } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { ShadcnButton } from "@/components/ui/shadcn-button";
+import { BorderBeam } from "@/components/ui/BorderBeam";
 
 export interface PricingColumnProps {
   name: string;
@@ -66,6 +67,9 @@ export function PricingColumn({
         className
       )}
     >
+      {/* Border Beam for popular card */}
+      {isPopular && <BorderBeam duration={3} size={150} />}
+
       {/* Popular badge */}
       {isPopular && (
         <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">

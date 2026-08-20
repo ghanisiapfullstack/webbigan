@@ -1,8 +1,7 @@
 "use client";
-
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useScroll } from "framer-motion";
 import { Menu, X, MessageCircle } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
@@ -14,11 +13,45 @@ export function Navbar() {
   const router = useRouter();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState<string>("");
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 8);
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  // Track active section on scroll
+  useEffect(() => {
+    const sectionIds = navigation
+      .filter((item) => item.href.startsWith("#"))
+      .map((item) => item.href.slice(1));
+
+    const observers: IntersectionObserver[] = [];
+
+    sectionIds.forEach((id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              setActiveSection(`#${id}`);
+            }
+          });
+        },
+        {
+          rootMargin: "-40% 0px -50% 0px",
+          threshold: 0,
+        }
+      );
+
+      observer.observe(el);
+      observers.push(observer);
+    });
+
+    return () => observers.forEach((obs) => obs.disconnect());
   }, []);
 
   // Lock body scroll when mobile menu is open
@@ -29,19 +62,23 @@ export function Navbar() {
     };
   }, [menuOpen]);
 
-  const handleNavClick = (href: string, e: React.MouseEvent<HTMLAnchorElement>) => {
+  const handleNavClick = (
+    href: string,
+    e: React.MouseEvent<HTMLAnchorElement>
+  ) => {
     e.preventDefault();
     setMenuOpen(false);
 
-    // Check if it's a hash link (starts with #) or a route
     if (href.startsWith("#")) {
+      setActiveSection(href);
       const el = document.querySelector(href);
       if (el) el.scrollIntoView({ behavior: "smooth" });
     } else {
-      // Navigate to route using Next.js router
       router.push(href);
     }
   };
+
+  const { scrollYProgress } = useScroll();
 
   return (
     <>
@@ -51,6 +88,11 @@ export function Navbar() {
           scrolled && "border-b border-[#b9bbc6]"
         )}
       >
+        {/* Scroll Progress Bar */}
+        <motion.div
+          className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#ff5900] origin-left z-50"
+          style={{ scaleX: scrollYProgress }}
+        />
         <Container>
           <nav
             className="flex h-16 items-center justify-between"
@@ -71,17 +113,41 @@ export function Navbar() {
 
             {/* Desktop Nav Links */}
             <ul className="hidden items-center gap-7 md:flex" role="list">
-              {navigation.map((item) => (
-                <li key={item.href}>
-                  <a
-                    href={item.href}
-                    onClick={(e) => handleNavClick(item.href, e)}
-                    className="text-[14px] font-medium tracking-[-0.01em] text-[#000000] transition-colors hover:text-[#60646c]"
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))}
+              {navigation.map((item) => {
+                const isActive = activeSection === item.href;
+                return (
+                  <li key={item.href} className="relative">
+                    <a
+                      href={item.href}
+                      onClick={(e) => handleNavClick(item.href, e)}
+                      className={cn(
+                        "relative text-[14px] font-medium tracking-[-0.01em] transition-colors duration-200",
+                        isActive
+                          ? "text-[#000000]"
+                          : "text-[#60646c] hover:text-[#000000]"
+                      )}
+                    >
+                      {item.label}
+
+                      {/* Active underline indicator */}
+                      {isActive && (
+                        <motion.span
+                          layoutId="navbar-indicator"
+                          className="absolute -bottom-1 left-0 right-0 h-[2px] rounded-full bg-[#ff5900]"
+                          initial={{ opacity: 0, scaleX: 0 }}
+                          animate={{ opacity: 1, scaleX: 1 }}
+                          exit={{ opacity: 0, scaleX: 0 }}
+                          transition={{
+                            type: "spring",
+                            stiffness: 380,
+                            damping: 30,
+                          }}
+                        />
+                      )}
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
 
             {/* Desktop CTA */}
@@ -128,18 +194,41 @@ export function Navbar() {
             aria-label="Mobile navigation menu"
           >
             <ul className="flex flex-col gap-1" role="list">
-              {navigation.map((item) => (
-                <li key={item.href}>
-                  <a
-                    href={item.href}
-                    onClick={(e) => handleNavClick(item.href, e)}
-                    className="block border-b border-[#f3f3f7] py-4 text-[18px] font-medium tracking-[-0.01em] text-[#000000]"
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))}
+              {navigation.map((item) => {
+                const isActive = activeSection === item.href;
+                return (
+                  <li key={item.href}>
+                    <a
+                      href={item.href}
+                      onClick={(e) => handleNavClick(item.href, e)}
+                      className={cn(
+                        "flex items-center justify-between border-b border-[#f3f3f7] py-4 text-[18px] font-medium tracking-[-0.01em] transition-colors duration-200",
+                        isActive ? "text-[#ff5900]" : "text-[#000000]"
+                      )}
+                    >
+                      {item.label}
+
+                      {/* Active dot indicator on mobile */}
+                      {isActive && (
+                        <motion.span
+                          layoutId="mobile-indicator"
+                          className="h-2 w-2 rounded-full bg-[#ff5900]"
+                          initial={{ opacity: 0, scale: 0 }}
+                          animate={{ opacity: 1, scale: 1 }}
+                          exit={{ opacity: 0, scale: 0 }}
+                          transition={{
+                            type: "spring",
+                            stiffness: 380,
+                            damping: 30,
+                          }}
+                        />
+                      )}
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
+
             <div className="mt-auto pt-8">
               <Button
                 href={buildWhatsAppUrl()}
