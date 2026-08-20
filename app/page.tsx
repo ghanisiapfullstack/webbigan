@@ -1,5 +1,4 @@
 import { Navbar } from "@/components/layout/Navbar";
-import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
 import { WhyWebbigan } from "@/components/sections/WhyWebbigan";
@@ -25,7 +24,6 @@ export default function HomePage() {
         <FAQ />
         <FinalCTA />
       </main>
-      <Footer />
     </>
   );
 }
