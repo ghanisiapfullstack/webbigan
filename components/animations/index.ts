@@ -9,4 +9,3 @@
 
 export { FooterReveal, StickySection } from "./FooterReveal";
 export { SplitCard } from "./SplitCard";
-export { SmoothScroll } from "./SmoothScroll";

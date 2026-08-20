@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Syne } from "next/font/google";
-import { SmoothScroll } from "@/components/animations";
 import "./globals.css";
 
 const inter = Inter({
@@ -37,9 +36,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id" className={`${inter.variable} ${syne.variable}`}>
-      <SmoothScroll>
-        <body className="font-sans antialiased">{children}</body>
-      </SmoothScroll>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   );
 }
