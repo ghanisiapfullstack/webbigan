@@ -7,5 +7,5 @@
  * import { FooterReveal, SplitCard } from "@/components/animations"
  */
 
-export { FooterReveal } from "./FooterReveal";
+export { FooterReveal, StickySection } from "./FooterReveal";
 export { SplitCard } from "./SplitCard";

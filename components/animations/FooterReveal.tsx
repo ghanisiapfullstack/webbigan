@@ -1,6 +1,6 @@
 "use client";
-import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { useRef } from "react";
+import { motion, useScroll, useTransform } from "framer-motion";
 
 interface FooterRevealProps {
   children: React.ReactNode;
@@ -9,31 +9,39 @@ interface FooterRevealProps {
 
 /**
  * FooterReveal
- * Wraps footer with a sticky reveal effect.
- * Footer stays fixed at bottom, content above scrolls over it.
+ * The section above (CTA) is sticky and scrolls away,
+ * revealing the footer underneath — like motion.dev example.
+ *
+ * Usage:
+ * <FooterReveal>
+ *   <Footer />
+ * </FooterReveal>
+ *
+ * The CTA section above should have: className="sticky top-0 z-10"
  */
 export function FooterReveal({ children, className }: FooterRevealProps) {
-  const ref = useRef<HTMLDivElement>(null);
-
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end end"],
-  });
-
-  const smoothProgress = useSpring(scrollYProgress, {
-    stiffness: 80,
-    damping: 20,
-  });
-
-  const y = useTransform(smoothProgress, [0, 1], ["8%", "0%"]);
-  const scale = useTransform(smoothProgress, [0, 1], [0.96, 1]);
-  const opacity = useTransform(smoothProgress, [0, 0.4], [0, 1]);
-
   return (
-    <div ref={ref} className={`relative ${className ?? ""}`}>
-      <motion.div style={{ y, scale, opacity }}>
-        {children}
-      </motion.div>
+    <div className={`relative z-0 ${className ?? ""}`}>
+      {children}
+    </div>
+  );
+}
+
+/**
+ * StickySection
+ * Wrap the section ABOVE the footer with this.
+ * It becomes sticky so footer peeks underneath as you scroll.
+ */
+export function StickySection({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <div className={`sticky top-0 z-10 ${className ?? ""}`}>
+      {children}
     </div>
   );
 }
