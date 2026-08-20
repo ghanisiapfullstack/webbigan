@@ -97,7 +97,7 @@ const steps = [
     number: "01",
     title: "Chat With Me",
     description: "Ceritakan bisnis dan kebutuhanmu lewat WhatsApp. Tidak perlu meeting — cukup chat.",
-    tag: "via WhatsApp",
+    tag: "WhatsApp",
     visual: "whatsapp" as const,
   },
   {
@@ -347,3 +347,6 @@ export function HowItWorks() {
     </section>
   );
 }
+
+
+
