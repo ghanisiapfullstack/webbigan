@@ -19,7 +19,7 @@ export function About() {
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.05em] text-[#ff5900]">
               Tentang
             </p>
-            <h2 className="text-[36px] font-semibold leading-[1.21] tracking-[-0.02em] text-[#000000]">
+            <h2 className="text-4xl font-normal uppercase tracking-tight text-[#000000] md:text-5xl">
               Tentang Webbigan.
             </h2>
             <div className="mt-6 space-y-4 text-[16px] leading-relaxed tracking-[-0.01em] text-gray-600">

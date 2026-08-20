@@ -1,5 +1,4 @@
 "use client";
-
 import { useEffect, useRef } from "react";
 
 export function DotGridBackground() {
@@ -12,6 +11,7 @@ export function DotGridBackground() {
     if (!ctx) return;
 
     let raf: number;
+    let isVisible = true;
     let mouseX = -1000;
     let mouseY = -1000;
     let isMobile = false;
@@ -19,44 +19,13 @@ export function DotGridBackground() {
     const SPACING = 30;
     const BASE_R = 1.5;
     const HOVER_R = 100;
-    const SCAN_DUR = 2500;
-    const SCAN_PAUSE = 4000;
     const DEFAULT_COLOR = "rgba(185,187,198,0.45)";
     const ACTIVE_COLOR = "#ff5900";
-
-    class Particle {
-      x = 0; y = 0; vx = 0; vy = 0; size = 0;
-      constructor(w: number, h: number) { this.reset(w, h); }
-      reset(w: number, h: number) {
-        this.x = Math.random() * w;
-        this.y = Math.random() * h;
-        this.vx = (Math.random() - 0.5) * 0.4;
-        this.vy = (Math.random() - 0.5) * 0.4;
-        this.size = Math.random() * 1.5;
-      }
-      update(w: number, h: number) {
-        this.x += this.vx; this.y += this.vy;
-        if (this.x < 0 || this.x > w) this.vx *= -1;
-        if (this.y < 0 || this.y > h) this.vy *= -1;
-      }
-      draw(c: CanvasRenderingContext2D) {
-        c.beginPath();
-        c.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        c.fillStyle = "rgba(255,89,0,0.1)";
-        c.fill();
-      }
-    }
-
-    const particles: Particle[] = [];
 
     const resize = () => {
       canvas.width = canvas.offsetWidth;
       canvas.height = canvas.offsetHeight;
       isMobile = window.innerWidth < 768;
-      particles.length = 0;
-      const n = isMobile ? 10 : 30;
-      for (let i = 0; i < n; i++)
-        particles.push(new Particle(canvas.width, canvas.height));
     };
 
     const onMouseMove = (e: MouseEvent) => {
@@ -65,31 +34,30 @@ export function DotGridBackground() {
       mouseX = e.clientX - r.left;
       mouseY = e.clientY - r.top;
     };
-    const onMouseLeave = () => { mouseX = -1000; mouseY = -1000; };
+
+    const onMouseLeave = () => {
+      mouseX = -1000;
+      mouseY = -1000;
+    };
 
     const draw = () => {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      particles.forEach(p => { p.update(canvas.width, canvas.height); p.draw(ctx); });
+      if (!isVisible) return;
 
-      const loopTime = performance.now() % (SCAN_DUR + SCAN_PAUSE);
-      const scanY = isMobile
-        ? (Math.min(loopTime / SCAN_DUR, 1)) * (canvas.height + HOVER_R * 2) - HOVER_R
-        : 0;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
 
       for (let x = 0; x < canvas.width; x += SPACING) {
         for (let y = 0; y < canvas.height; y += SPACING) {
-          const dx = x - mouseX, dy = y - mouseY;
-          const dist = isMobile
-            ? Math.abs(y - scanY)
-            : Math.sqrt(dx * dx + dy * dy);
+          const dx = x - mouseX;
+          const dy = y - mouseY;
+          const dist = Math.sqrt(dx * dx + dy * dy);
 
-          if (dist < HOVER_R) {
+          if (!isMobile && dist < HOVER_R) {
             const scale = 1 - dist / HOVER_R;
             ctx.fillStyle = ACTIVE_COLOR;
-            ctx.shadowBlur = isMobile ? 0 : 12;
-            ctx.shadowColor = isMobile ? "transparent" : "rgba(255,89,0,0.35)";
+            ctx.shadowBlur = 12;
+            ctx.shadowColor = "rgba(255,89,0,0.35)";
             ctx.beginPath();
-            ctx.arc(x, y, BASE_R + scale * (isMobile ? 2 : 3), 0, Math.PI * 2);
+            ctx.arc(x, y, BASE_R + scale * 3, 0, Math.PI * 2);
             ctx.fill();
           } else {
             ctx.fillStyle = DEFAULT_COLOR;
@@ -101,17 +69,38 @@ export function DotGridBackground() {
           }
         }
       }
+
       raf = requestAnimationFrame(draw);
     };
 
+    // Pause rAF when not in viewport
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          isVisible = entry.isIntersecting;
+          if (isVisible) {
+            raf = requestAnimationFrame(draw);
+          } else {
+            cancelAnimationFrame(raf);
+          }
+        });
+      },
+      { threshold: 0 }
+    );
+
+    observer.observe(canvas);
+
     const ro = new ResizeObserver(resize);
     ro.observe(canvas);
+
     window.addEventListener("mousemove", onMouseMove);
     window.addEventListener("mouseleave", onMouseLeave);
+
     resize();
-    draw();
+    raf = requestAnimationFrame(draw);
 
     return () => {
+      observer.disconnect();
       ro.disconnect();
       window.removeEventListener("mousemove", onMouseMove);
       window.removeEventListener("mouseleave", onMouseLeave);

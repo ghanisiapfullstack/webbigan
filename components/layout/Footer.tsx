@@ -24,7 +24,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex items-center gap-2 text-[14px] font-medium text-[#b9bbc6] transition-colors hover:text-white"
               >
-                <MessageCircle size={15} aria-hidden="true" />
+                
                 {siteConfig.whatsapp.display}
               </a>
             </div>
@@ -62,7 +62,7 @@ export function Footer() {
                     className="inline-flex items-center gap-1.5 text-[14px] tracking-[-0.01em] text-[#b9bbc6] transition-colors hover:text-white"
                   >
                     byghani.com
-                    <ExternalLink size={12} aria-hidden="true" />
+                    
                   </a>
                 </li>
               </ul>
