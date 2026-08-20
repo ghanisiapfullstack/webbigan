@@ -1,6 +1,6 @@
 "use client";
-import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
 
 const lines = [
   { text: "Webbigan", reverse: false },
@@ -9,7 +9,6 @@ const lines = [
 
 function MarqueeLine({
   text,
-  reverse,
   x,
 }: {
   text: string;
@@ -45,10 +44,8 @@ export function ScrollMarquee() {
     offset: ["start end", "end start"],
   });
 
-  // Line 1: moves left as scroll progresses
-  const x1 = useTransform(scrollYProgress, [0, 1], ["0%", "-30%"]);
-  // Line 2: moves right as scroll progresses
-  const x2 = useTransform(scrollYProgress, [0, 1], ["-30%", "0%"]);
+  const x1 = useTransform(scrollYProgress, [0, 1], ["0%", "-20%"]);
+  const x2 = useTransform(scrollYProgress, [0, 1], ["-20%", "0%"]);
 
   return (
     <section
