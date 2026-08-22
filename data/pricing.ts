@@ -28,7 +28,7 @@ export const pricingTiers: PricingTier[] = [
     id: "standard",
     name: "Standard",
     subtitle: "Landing Pages",
-    price: "Rp1.200.000",
+    price: "Rp700.000",
     description:
       "Cocok untuk business / studio yang membutuhkan Landing Pages  profesional dengan scope yang tetap efisien.",
     features: [
@@ -47,13 +47,13 @@ export const pricingTiers: PricingTier[] = [
     ],
     ctaLabel: "Mulai dengan Standard",
     ctaMessage:
-      "Halo Webbigan, saya tertarik paket Standard (Rp1.200.000). Bisnis saya di bidang ___. Bisa konsultasi?",
+      "Halo Webbigan, saya tertarik paket Standard (Rp700.000). Bisnis saya di bidang ___. Bisa konsultasi?",
   },
   {
     id: "professional",
     name: "Professional",
     subtitle: "Company Profile",
-    price: "Rp1.500.000",
+    price: "Rp1.000.000",
     popular: true,
     description:
       "Cocok untuk brand / studio yang membutuhkan website dengan visual storytelling dan presentation yang lebih polished.",
@@ -81,7 +81,7 @@ export const pricingTiers: PricingTier[] = [
     ],
     ctaLabel: "Mulai dengan Professional",
     ctaMessage:
-      "Halo Webbigan, saya tertarik paket Professional (Rp1.500.000). Bisnis saya di bidang ___. Bisa konsultasi?",
+      "Halo Webbigan, saya tertarik paket Professional (Rp1.000.000). Bisnis saya di bidang ___. Bisa konsultasi?",
   },
 ];
 
