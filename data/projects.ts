@@ -25,15 +25,15 @@ export const projects: Project[] = [
     portfolioUrl: "https://tjangkir-kopi-app.vercel.app/",
   },
   {
-    id: "studio-wo",
-    title: "Studio Wo",
+    id: "creative-studio",
+    title: "Creative-Studio",
     category: "Creative Studio",
     type: "Company Profile",
     description:
-      "Studio kreatif tanpa web proper, sekarang punya portfolio dan identitas visual yang solid.",
-    image: "/projects/studio-wo.webp",
+      "A personally initiated portfolio website concept built for Creative Studio as a frontend implementation and outreach project.",
+    image: "/projects/creative-studio.webp",
     liveUrl: undefined,
-    portfolioUrl: "https://studio-wo.vercel.app/",
+    portfolioUrl: "https://creative-studio.ghanifabihaziq.workers.dev/",
   },
   {
     id: "iadmin-notary",
