@@ -38,5 +38,15 @@
         "image": "\/storage\/projects\/01M0AT8ZG85NFHCV58PAKFED95.webp",
         "liveUrl": "https:\/\/burncup.com",
         "portfolioUrl": "https:\/\/byghani.com\/burncup"
+    },
+    {
+        "id": "5",
+        "title": "Sabio Design",
+        "category": "Architecture \u00b7 Interior \u00b7 Design & Build",
+        "type": "Company Profile",
+        "description": "Studio arsitektur dan interior yang menghadirkan ruang bermakna dengan memadukan fungsi, karakter, dan estetika.",
+        "image": "\/projects\/sabio-design.png",
+        "liveUrl": "https:\/\/sabio-design.com",
+        "portfolioUrl": null
     }
 ]
