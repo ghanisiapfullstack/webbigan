@@ -27,6 +27,10 @@ export const metadata: Metadata = {
     siteName: "Webbigan",
     type: "website",
   },
+  icons: {
+    icon: "/webbigan-logo.png",
+    apple: "/webbigan-logo.png",
+  },
 };
 
 export default function RootLayout({

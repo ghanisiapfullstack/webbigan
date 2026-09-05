@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 import { motion, AnimatePresence, useScroll } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
@@ -119,10 +120,18 @@ export function Navbar() {
                 e.preventDefault();
                 router.push("/");
               }}
-              className="text-[18px] font-semibold tracking-[-0.02em] text-[#000000]"
+              className="relative block h-11 w-[150px] overflow-hidden"
               aria-label="Webbigan — Home"
             >
-              Webbigan
+              <Image
+                src="/webbigan-logo.png"
+                alt="Webbigan Studio"
+                width={800}
+                height={800}
+                priority
+                className="absolute left-[-34px] top-[-84px] max-w-none"
+                style={{ width: 218, height: 218 }}
+              />
             </a>
 
             {/* Desktop Nav Links */}

@@ -28,7 +28,7 @@ export const pricingTiers: PricingTier[] = [
     id: "standard",
     name: "Standard",
     subtitle: "Landing Pages",
-    price: "Rp700.000",
+    price: "Rp 1.500.000",
     description:
       "Cocok untuk business / studio yang membutuhkan Landing Pages  profesional dengan scope yang tetap efisien.",
     features: [
@@ -47,13 +47,13 @@ export const pricingTiers: PricingTier[] = [
     ],
     ctaLabel: "Mulai dengan Standard",
     ctaMessage:
-      "Halo Webbigan, saya tertarik paket Standard (Rp700.000). Bisnis saya di bidang ___. Bisa konsultasi?",
+      "Halo Webbigan, saya tertarik paket Standard (Rp 1.500.000). Bisnis saya di bidang ___. Bisa konsultasi?",
   },
   {
     id: "professional",
     name: "Professional",
     subtitle: "Company Profile",
-    price: "Rp1.000.000",
+    price: "Rp 2.000.000",
     popular: true,
     description:
       "Cocok untuk brand / studio yang membutuhkan website dengan visual storytelling dan presentation yang lebih polished.",
@@ -81,23 +81,23 @@ export const pricingTiers: PricingTier[] = [
     ],
     ctaLabel: "Mulai dengan Professional",
     ctaMessage:
-      "Halo Webbigan, saya tertarik paket Professional (Rp1.000.000). Bisnis saya di bidang ___. Bisa konsultasi?",
+      "Halo Webbigan, saya tertarik paket Professional (Rp 2.000.000). Bisnis saya di bidang ___. Bisa konsultasi?",
   },
 ];
 
 export const additionalFees: AdditionalFee[] = [
   {
     label: "Extra Revisi",
-    price: "Rp200.000 / round",
+    price: "Rp 200.000 / round",
   },
   {
     label: "Visual Curation",
-    price: "Rp250.000 / 5 photos",
+    price: "Rp 250.000 / 5 photos",
     note: "Visual / Image Assets(Semisal mau nambah portfolio) Rp. 50.000 per portfolio",
   },
     {
     label: "Additional Pages",
-    price: "Rp300.000 /pages",
+    price: "Rp 300.000 /pages",
     note: "Nambah halaman tambahan di luar scope awal (misal: halaman blog, halaman produk, dsb).",
   },
 ];
