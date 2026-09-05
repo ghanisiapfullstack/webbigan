@@ -57,4 +57,14 @@ export const projects: Project[] = [
     liveUrl: undefined,
     portfolioUrl: "https://www.burncup.com",
   },
+  {
+    id: "sabio-design",
+    title: "Sabio Design",
+    category: "Architecture · Interior · Design & Build",
+    type: "Company Profile",
+    description:
+      "Studio arsitektur dan interior yang menghadirkan ruang bermakna dengan memadukan fungsi, karakter, dan estetika.",
+    image: "/projects/sabio-design.png",
+    liveUrl: "https://sabio-design.com",
+  },
 ];
