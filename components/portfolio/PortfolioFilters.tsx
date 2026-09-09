@@ -1,29 +1,40 @@
-"use client";
-
-import { useState } from "react";
 import { cn } from "@/lib/utils";
+import type { ProjectType } from "@/data/projects";
+
+export type ProjectFilter = "all" | ProjectType;
 
 const filterOptions = [
-  { id: "all", label: "Semua Project" },
-  { id: "landing-page", label: "Landing Page" },
-  { id: "company-profile", label: "Company Profile" },
-  { id: "custom", label: "Custom Development" },
-];
+  { id: "all", label: "Semua project" },
+  { id: "Landing Page", label: "Landing Page" },
+  { id: "Company Profile", label: "Company Profile" },
+  { id: "Custom · Full-Stack", label: "Custom Development" },
+] satisfies { id: ProjectFilter; label: string }[];
 
-export function PortfolioFilters() {
-  const [activeFilter, setActiveFilter] = useState("all");
+interface PortfolioFiltersProps {
+  activeFilter: ProjectFilter;
+  onFilterChange: (filter: ProjectFilter) => void;
+}
 
+export function PortfolioFilters({
+  activeFilter,
+  onFilterChange,
+}: PortfolioFiltersProps) {
   return (
-    <div className="flex flex-wrap items-center justify-center gap-3">
+    <div
+      className="flex flex-wrap items-center gap-2"
+      aria-label="Filter tipe project"
+    >
       {filterOptions.map((option) => (
         <button
           key={option.id}
-          onClick={() => setActiveFilter(option.id)}
+          type="button"
+          aria-pressed={activeFilter === option.id}
+          onClick={() => onFilterChange(option.id)}
           className={cn(
-            "rounded-full px-5 py-2 text-sm font-medium transition-all duration-200",
+            "rounded-full border px-4 py-2 text-sm font-semibold outline-none transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-[#ff5900] focus-visible:ring-offset-2",
             activeFilter === option.id
-              ? "bg-[#ff5900] text-white shadow-sm"
-              : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+              ? "border-[#000710] bg-[#000710] text-white"
+              : "border-[#dfe0e5] bg-white text-[#60646c] hover:border-[#ff5900] hover:text-[#000710]"
           )}
         >
           {option.label}

@@ -29,7 +29,7 @@ export function AnimatedSection({
 
   return (
     <Component
-      initial="hidden"
+      initial={false}
       whileInView="visible"
       viewport={{ once: true, margin: "-80px" }}
       custom={delay}

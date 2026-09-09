@@ -11,7 +11,6 @@ export const siteConfig = {
       "Halo Webbigan, saya tertarik buat Landing Page / Company Profile. Bisnis saya di bidang ___. Bisa konsultasi?",
   },
   links: {
-    portfolio: "https://www.byghani.com",
-    instagram: "",
+    instagram: "https://www.instagram.com/webbiganstudio/",
   },
 } as const;

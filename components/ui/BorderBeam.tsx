@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef } from "react";
-import { motion, useAnimationFrame, useMotionValue } from "framer-motion";
+import { useAnimationFrame, useMotionValue } from "framer-motion";
 
 interface BorderBeamProps {
   size?: number;

@@ -69,7 +69,7 @@ export function PricingColumn({
           {/* Popular badge */}
       {isPopular && (
         <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
-          <span className="rounded-[6px] bg-[#ff5900] px-3 py-1 text-xs font-semibold text-white">
+          <span className="rounded-[6px] bg-[#ff5900] px-3 py-1 text-xs font-semibold text-[#000710]">
             Paling Populer
           </span>
         </div>

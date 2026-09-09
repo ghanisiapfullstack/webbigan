@@ -2,7 +2,8 @@ import { Container } from "@/components/ui/Container";
 import { navigation } from "@/data/navigation";
 import { siteConfig } from "@/data/site";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
-import { MessageCircle, ExternalLink } from "lucide-react";
+import { InstagramIcon } from "@/components/ui/InstagramIcon";
+import { MessageCircle } from "lucide-react";
 
 export function Footer() {
   return (
@@ -38,7 +39,7 @@ export function Footer() {
                 {navigation.map((item) => (
                   <li key={item.href}>
                     <a
-                      href={item.href}
+                      href={`/${item.href}`}
                       className="text-[14px] tracking-[-0.01em] text-[#b9bbc6] transition-colors hover:text-white"
                     >
                       {item.label}
@@ -48,21 +49,32 @@ export function Footer() {
               </ul>
             </div>
 
-            {/* Links */}
+            {/* Contact */}
             <div>
               <p className="mb-4 text-[14px] font-semibold tracking-[-0.01em] text-white">
-                Links
+                Terhubung
               </p>
               <ul className="flex flex-col gap-3" role="list">
                 <li>
                   <a
-                    href={siteConfig.links.portfolio}
+                    href={siteConfig.links.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-[14px] tracking-[-0.01em] text-[#b9bbc6] transition-colors hover:text-white"
                   >
-                    byghani.com
-                    
+                    <InstagramIcon size={15} />
+                    @webbiganstudio
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={buildWhatsAppUrl()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-[14px] tracking-[-0.01em] text-[#b9bbc6] transition-colors hover:text-white"
+                  >
+                    <MessageCircle size={15} aria-hidden="true" />
+                    WhatsApp
                   </a>
                 </li>
               </ul>
@@ -75,15 +87,7 @@ export function Footer() {
               © 2026 Webbigan. All rights reserved.
             </p>
             <p className="text-[12px] tracking-[-0.01em] text-[#6f737b]">
-              Built by{" "}
-              <a
-                href={siteConfig.links.portfolio}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#b9bbc6] transition-colors hover:text-white"
-              >
-                Ghani
-              </a>
+              Built by <span className="text-[#b9bbc6]">Ghani</span>
             </p>
           </div>
         </div>

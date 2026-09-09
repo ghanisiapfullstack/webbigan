@@ -52,6 +52,31 @@
 }
 
 @layer base {
+  ::selection {
+    background: #ff5900;
+    color: #000710;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #ff5900 #f3f3f7;
+  }
+
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #f3f3f7;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    border: 2px solid #f3f3f7;
+    border-radius: 999px;
+    background: #ff5900;
+  }
+
   html {
     scroll-behavior: smooth;
   }

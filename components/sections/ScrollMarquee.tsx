@@ -1,5 +1,6 @@
 "use client";
 import { motion, useScroll, useTransform } from "framer-motion";
+import type { MotionValue } from "framer-motion";
 import { useRef } from "react";
 
 const lines = [
@@ -12,8 +13,7 @@ function MarqueeLine({
   x,
 }: {
   text: string;
-  reverse: boolean;
-  x: any;
+  x: MotionValue<string>;
 }) {
   const repeated = Array(10).fill(text);
 
@@ -54,8 +54,8 @@ export function ScrollMarquee() {
       aria-hidden="true"
     >
       <div className="flex flex-col gap-2">
-        <MarqueeLine text={lines[0].text} reverse={false} x={x1} />
-        <MarqueeLine text={lines[1].text} reverse={true} x={x2} />
+        <MarqueeLine text={lines[0].text} x={x1} />
+        <MarqueeLine text={lines[1].text} x={x2} />
       </div>
     </section>
   );

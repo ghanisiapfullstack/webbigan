@@ -1,6 +1,6 @@
 "use client";
 
-import { Info, MessageCircle } from "lucide-react";
+import { Info } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";

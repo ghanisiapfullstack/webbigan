@@ -2,6 +2,8 @@
 import { Container } from "@/components/ui/Container";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
+import { siteConfig } from "@/data/site";
+import { InstagramIcon } from "@/components/ui/InstagramIcon";
 
 function WhatsAppIcon({ size = 20 }: { size?: number }) {
   return (
@@ -20,37 +22,42 @@ function WhatsAppIcon({ size = 20 }: { size?: number }) {
 export function FinalCTA() {
   return (
     <section
-      className="relative overflow-hidden bg-gradient-to-br from-orange-500 to-orange-600 py-24 text-white md:py-32"
+      className="relative overflow-hidden bg-[#000710] py-24 text-white md:py-32"
       aria-label="Final Call to Action"
     >
-      {/* Decorative elements */}
-      <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-white/5 blur-3xl" />
-      <div className="absolute -bottom-32 -left-32 h-96 w-96 rounded-full bg-white/5 blur-3xl" />
+      <div className="absolute inset-x-0 top-0 h-1 bg-[#ff5900]" />
 
       <Container>
         <AnimatedSection as="div">
           <div className="relative z-10 mx-auto max-w-3xl text-center">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-orange-100">
-              Mulai Sekarang
-            </p>
             <h2 className="mb-4 text-3xl font-bold leading-tight tracking-tight md:text-5xl">
               Siap punya rumah digital sendiri?
             </h2>
-            <p className="mx-auto mb-10 max-w-2xl text-lg leading-relaxed text-orange-100 md:text-xl">
+            <p className="mx-auto mb-10 max-w-2xl text-lg leading-relaxed text-[#b9bbc6] md:text-xl">
               Chat langsung via WhatsApp. Gratis konsultasi, tidak ada
               kewajiban lanjut.
             </p>
 
-            {/* CTA Button */}
-            <a
-              href={buildWhatsAppUrl()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 font-bold text-orange-600 shadow-lg transition-transform duration-200 hover:scale-105"
-            >
-              <WhatsAppIcon size={20} />
-              Hubungi via WhatsApp
-            </a>
+            <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <a
+                href={buildWhatsAppUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-3 rounded-full bg-[#ff5900] px-8 py-4 font-bold text-[#000710] shadow-lg outline-none transition-[background-color,transform] duration-200 hover:scale-[1.03] hover:bg-white focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-[#000710]"
+              >
+                <WhatsAppIcon size={20} />
+                Hubungi via WhatsApp
+              </a>
+              <a
+                href={siteConfig.links.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/70 px-7 py-4 font-semibold text-white outline-none transition-colors hover:bg-white hover:text-[#000710] focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-[#000710]"
+              >
+                <InstagramIcon size={19} />
+                Instagram
+              </a>
+            </div>
           </div>
         </AnimatedSection>
       </Container>

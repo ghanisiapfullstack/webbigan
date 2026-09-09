@@ -1,10 +1,11 @@
-import { ExternalLink } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
-import { siteConfig } from "@/data/site";
+import { projects } from "@/data/projects";
 
 const stats = [
-  { value: "4+", label: "Project Selesai" },
+  { value: `${projects.length}+`, label: "Project Selesai" },
   { value: "2", label: "Layanan Utama" },
   { value: "100%", label: "Custom Design · Mobile-first" },
 ];
@@ -34,22 +35,20 @@ export function About() {
                 pakai.
               </p>
             </div>
-            <a
-              href={siteConfig.links.portfolio}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 rounded-[10px] border border-[#ff5900] bg-white px-5 py-2.5 text-[14px] font-semibold text-[#ff5900] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#ff5900] hover:text-white hover:shadow-md"
+            <Link
+              href="/portfolio"
+              className="mt-6 inline-flex items-center gap-2 rounded-[10px] border border-[#ff5900] bg-[#ff5900] px-5 py-2.5 text-[14px] font-semibold text-[#000710] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#000710] hover:text-white hover:shadow-md"
             >
-              Lihat portfolio di byghani.com
-              <ExternalLink size={14} aria-hidden="true" />
-            </a>
+              Lihat semua project
+              <ArrowRight size={14} aria-hidden="true" />
+            </Link>
           </AnimatedSection>
 
           {/* Right Column - Stat Cards (Bento Layout) */}
           <AnimatedSection as="div" delay={0.1}>
             <div className="grid grid-cols-2 gap-4 lg:gap-6">
               {/* Card 1 & 2 - First Row */}
-              {stats.slice(0, 2).map((stat, index) => (
+              {stats.slice(0, 2).map((stat) => (
                 <div
                   key={stat.label}
                   className="group rounded-2xl border border-gray-100 bg-white p-6 shadow-[0_4px_20px_rgb(0,0,0,0.03)] transition-all duration-300 hover:-translate-y-1 hover:shadow-md"

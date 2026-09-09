@@ -1,12 +1,11 @@
 "use client";
-import { motion } from "framer-motion";
-import { ExternalLink } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SplitCard } from "@/components/animations";
+import { PortfolioGrid } from "@/components/portfolio/PortfolioGrid";
 import { projects } from "@/data/projects";
-import { siteConfig } from "@/data/site";
 
 export function ProjectShowcase() {
   return (
@@ -18,45 +17,26 @@ export function ProjectShowcase() {
       <Container>
         <AnimatedSection as="div">
           <SectionHeading
-            eyebrow="Portfolio"
-            title="Project yang sudah live."
-            description="Bukan template. Semua dibangun custom sesuai kebutuhan masing-masing bisnis."
+            title="Yang sudah kami bangun."
+            description="Website dan produk digital yang dirancang sesuai kebutuhan nyata setiap bisnis. Klik card untuk melihat project live."
           />
         </AnimatedSection>
 
-        {/* Split Cards */}
-        <div className="mt-16 flex flex-col gap-24 md:gap-32">
-          {projects.map((project, index) => (
-            <SplitCard
-              key={project.id}
-              index={index}
-              title={project.title}
-              category={project.category}
-              type={project.type}
-              description={project.description}
-              image={project.image}
-              liveUrl={project.liveUrl}
-              portfolioUrl={project.portfolioUrl}
-            />
-          ))}
-        </div>
+        <PortfolioGrid projects={projects} />
 
-        {/* Portfolio link */}
         <AnimatedSection as="div" delay={0.2}>
-          <div className="mt-20 text-center">
-            <a
-              href={siteConfig.links.portfolio}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 text-base font-semibold text-[#000000] transition-colors hover:text-[#ff5900]"
+          <div className="mt-12 flex justify-center">
+            <Link
+              href="/portfolio"
+              className="group inline-flex items-center gap-3 rounded-full border border-[#000710] px-6 py-3 text-sm font-semibold text-[#000710] outline-none transition-colors hover:bg-[#000710] hover:text-white focus-visible:ring-2 focus-visible:ring-[#ff5900] focus-visible:ring-offset-4"
             >
-              Lihat semua project di byghani.com
-              <ExternalLink
-                size={16}
+              Lihat semua project
+              <ArrowRight
+                size={17}
                 className="transition-transform duration-300 group-hover:translate-x-1"
                 aria-hidden="true"
               />
-            </a>
+            </Link>
           </div>
         </AnimatedSection>
       </Container>

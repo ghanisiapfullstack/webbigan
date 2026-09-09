@@ -28,7 +28,7 @@ export function Button({
 
   const variants = {
     ember:
-      "bg-[#ff5900] text-white hover:brightness-105 active:brightness-95",
+      "bg-[#ff5900] text-[#000710] hover:brightness-105 active:brightness-95",
     outlined:
       "bg-white border border-[#b9bbc6] text-[#000000] hover:bg-[#f3f3f7]",
     ghost:

@@ -4,8 +4,7 @@
  * Import from here instead of individual files.
  *
  * Usage:
- * import { FooterReveal, SplitCard } from "@/components/animations"
+ * import { FooterReveal } from "@/components/animations"
  */
 
 export { FooterReveal, StickySection } from "./FooterReveal";
-export { SplitCard } from "./SplitCard";

@@ -7,10 +7,10 @@ import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import { DotGridBackground } from "@/components/ui/DotGridBackground";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
-import { siteConfig } from "@/data/site";
+import { projects } from "@/data/projects";
 
 const trustBadges = [
-  "4+ project live",
+  `${projects.length}+ project live`,
   "Landing Page & Compro",
   "Custom Design · Mobile-first",
 ];
@@ -47,7 +47,7 @@ export function Hero() {
       <Container className="relative z-10 flex min-h-[92svh] flex-col items-center justify-center py-32 text-center">
         <motion.div
           variants={containerVariants}
-          initial="hidden"
+          initial={false}
           animate="visible"
           className="mx-auto flex max-w-[920px] flex-col items-center"
         >
@@ -93,9 +93,7 @@ export function Hero() {
               Hubungi via WhatsApp
             </Button>
             <Button
-              href={siteConfig.links.portfolio}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#portfolio"
               variant="ghost"
               size="lg"
             >

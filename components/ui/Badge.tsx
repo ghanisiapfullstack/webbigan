@@ -12,7 +12,7 @@ export function Badge({ children, variant = "type", className }: BadgeProps) {
       className={cn(
         "inline-flex items-center rounded-[6px] px-2.5 py-1 text-xs font-medium",
         variant === "type" && "bg-[#f3f3f7] text-[#60646c]",
-        variant === "popular" && "bg-[#ff5900] text-white",
+        variant === "popular" && "bg-[#ff5900] text-[#000710]",
         variant === "trust" && "bg-[#f3f3f7] text-[#6f737b]",
         className
       )}

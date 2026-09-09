@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
+import Link from "next/link";
 import { motion, AnimatePresence, useScroll } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
@@ -87,7 +88,11 @@ export function Navbar() {
     if (href.startsWith("#")) {
       setActiveSection(href);
       const el = document.querySelector(href);
-      if (el) el.scrollIntoView({ behavior: "smooth" });
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth" });
+      } else {
+        router.push(`/${href}`);
+      }
     } else {
       router.push(href);
     }
@@ -114,12 +119,8 @@ export function Navbar() {
             aria-label="Main navigation"
           >
             {/* Logo */}
-            <a
+            <Link
               href="/"
-              onClick={(e) => {
-                e.preventDefault();
-                router.push("/");
-              }}
               className="relative block h-11 w-[150px] overflow-hidden"
               aria-label="Webbigan — Home"
             >
@@ -132,7 +133,7 @@ export function Navbar() {
                 className="absolute left-[-34px] top-[-84px] max-w-none"
                 style={{ width: 218, height: 218 }}
               />
-            </a>
+            </Link>
 
             {/* Desktop Nav Links */}
             <ul className="hidden items-center gap-7 md:flex" role="list">

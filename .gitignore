@@ -25,6 +25,11 @@
 .DS_Store
 *.pem
 
+# local planning and asset provenance
+/PRODUCT.md
+/public/projects/*.webp.json
+/public/projects/*.png.json
+
 # debug
 npm-debug.log*
 yarn-debug.log*
