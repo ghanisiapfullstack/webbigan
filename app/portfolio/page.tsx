@@ -9,7 +9,7 @@ import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Portfolio - Webbigan",
-  description: "Lihat semua project yang sudah kami kerjakan. Landing Page, Company Profile, dan Custom Development.",
+  description: "Explore Webbigan's live landing pages, company profiles, and custom development projects.",
 };
 
 export default async function PortfolioPage() {
@@ -22,20 +22,20 @@ export default async function PortfolioPage() {
             <AnimatedSection as="div">
               <div className="max-w-4xl">
                 <h1 className="font-display text-[clamp(3rem,8vw,6rem)] font-semibold uppercase leading-[0.88] tracking-[-0.035em] text-[#000710]">
-                  Project yang
+                  Work that is
                   <br />
-                  sudah live.
+                  already live.
                 </h1>
                 <p className="mt-8 max-w-[62ch] text-lg leading-8 text-[#60646c] md:text-xl">
-                  Dari company profile sampai produk full-stack. Setiap project
-                  dibangun untuk kebutuhan bisnis yang berbeda.
+                  From company profiles to full-stack products, every project
+                  is shaped around a different business need.
                 </p>
               </div>
             </AnimatedSection>
           </Container>
         </section>
 
-        <section className="bg-white py-16 md:py-24" aria-label="Daftar project">
+        <section className="bg-white py-16 md:py-24" aria-label="Project list">
           <Container>
             <PortfolioGrid projects={projects} filterable />
           </Container>
@@ -47,11 +47,11 @@ export default async function PortfolioPage() {
               <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
                 <div>
                   <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] md:text-5xl">
-                    Punya project berikutnya?
+                    Have a project in mind?
                   </h2>
                   <p className="mt-3 max-w-[58ch] text-[#b9bbc6]">
-                    Ceritakan kebutuhanmu. Konsultasi pertama gratis dan bisa
-                    dimulai langsung lewat chat.
+                    Tell us what you need. Your first consultation is free, and
+                    you can start with a simple message.
                   </p>
                 </div>
                 <a
@@ -60,7 +60,7 @@ export default async function PortfolioPage() {
                   rel="noopener noreferrer"
                   className="rounded-full bg-[#ff5900] px-6 py-3 text-sm font-semibold text-[#000710] outline-none transition-colors hover:bg-white focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-[#000710]"
                 >
-                  Hubungi via WhatsApp
+                  Chat on WhatsApp
                 </a>
               </div>
             </AnimatedSection>

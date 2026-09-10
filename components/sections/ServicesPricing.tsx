@@ -44,9 +44,9 @@ export function ServicesPricing() {
       <Container>
         <AnimatedSection as="div" className="pt-24">
           <SectionHeading
-            eyebrow="Layanan & Harga"
+            eyebrow="Services & Pricing"
             title="Simple pricing. Clear scope."
-            description="Dua paket utama untuk kebutuhan website yang berbeda. Tidak ada biaya bulanan wajib."
+            description="Two focused packages for different website needs, with no mandatory monthly fee."
           />
         </AnimatedSection>
       </Container>
@@ -63,7 +63,7 @@ export function ServicesPricing() {
             <div className="mb-4 flex items-center gap-2">
               <Info size={16} className="text-[#6f737b]" aria-hidden="true" />
               <h4 className="text-[14px] font-semibold tracking-[-0.01em] text-[#000000]">
-                Syarat & Ketentuan Tambahan
+                Additional Terms
               </h4>
             </div>
             <p className="mb-4 text-[13px] leading-[1.6] tracking-[-0.01em] text-[#60646c]">

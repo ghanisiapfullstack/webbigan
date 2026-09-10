@@ -45,7 +45,7 @@ export function PortfolioGrid({
 
       {visibleProjects.length === 0 && (
         <p className="rounded-2xl bg-[#f3f3f7] px-6 py-12 text-center text-[#60646c]">
-          Belum ada project pada kategori ini.
+          No projects found in this category.
         </p>
       )}
     </div>

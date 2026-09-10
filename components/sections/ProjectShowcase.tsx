@@ -17,8 +17,8 @@ export function ProjectShowcase() {
       <Container>
         <AnimatedSection as="div">
           <SectionHeading
-            title="Yang sudah kami bangun."
-            description="Website dan produk digital yang dirancang sesuai kebutuhan nyata setiap bisnis. Klik card untuk melihat project live."
+            title="Selected work, built to perform."
+            description="Websites and digital products designed around real business needs. Open any card to explore the live project."
           />
         </AnimatedSection>
 
@@ -30,7 +30,7 @@ export function ProjectShowcase() {
               href="/portfolio"
               className="group inline-flex items-center gap-3 rounded-full border border-[#000710] px-6 py-3 text-sm font-semibold text-[#000710] outline-none transition-colors hover:bg-[#000710] hover:text-white focus-visible:ring-2 focus-visible:ring-[#ff5900] focus-visible:ring-offset-4"
             >
-              Lihat semua project
+              View all projects
               <ArrowRight
                 size={17}
                 className="transition-transform duration-300 group-hover:translate-x-1"

@@ -122,7 +122,7 @@ export function Navbar() {
             <Link
               href="/"
               className="relative block h-11 w-[150px] overflow-hidden"
-              aria-label="Webbigan — Home"
+              aria-label="Webbigan Home"
             >
               <Image
                 src="/webbigan-logo.png"
@@ -183,7 +183,7 @@ export function Navbar() {
                 size="sm"
               >
                 <WhatsAppIcon size={16} aria-hidden="true" />
-                Hubungi WhatsApp
+                Chat on WhatsApp
               </Button>
             </div>
 
@@ -192,7 +192,7 @@ export function Navbar() {
               type="button"
               onClick={() => setMenuOpen(!menuOpen)}
               className="flex items-center justify-center rounded-md p-2 text-[#000000] md:hidden"
-              aria-label={menuOpen ? "Tutup menu" : "Buka menu"}
+              aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
               aria-controls="mobile-menu"
             >
@@ -262,7 +262,7 @@ export function Navbar() {
                 className="w-full justify-center"
               >
                 <WhatsAppIcon size={18} aria-hidden="true" />
-                Hubungi WhatsApp
+                Chat on WhatsApp
               </Button>
             </div>
           </motion.div>

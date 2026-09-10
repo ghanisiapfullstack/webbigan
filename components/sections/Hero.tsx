@@ -10,8 +10,8 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { projects } from "@/data/projects";
 
 const trustBadges = [
-  `${projects.length}+ project live`,
-  "Landing Page & Compro",
+  `${projects.length}+ live projects`,
+  "Landing Pages & Company Profiles",
   "Custom Design · Mobile-first",
 ];
 
@@ -54,7 +54,7 @@ export function Hero() {
           {/* Eyebrow */}
           <motion.div variants={itemVariants} className="mb-6 inline-block">
             <span className="inline-flex rounded-full border border-[#ff5900]/20 bg-[#fff8f5] px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.08em] text-[#ff5900]">
-              Identitas Digital di Luar Sosmed
+              A Digital Home Beyond Social Media
             </span>
           </motion.div>
 
@@ -64,9 +64,9 @@ export function Hero() {
             className="text-center text-[48px] font-black leading-[1.08] tracking-tighter text-[#000000] md:text-[72px] lg:text-[88px]"
             style={{ fontFamily: "var(--font-display)" }}
           >
-            Feed kamu sudah bagus.{" "}
-            <span className="text-[#ff5900]">Belum punya</span> rumah digital
-            sendiri.
+            Your feed looks great.{" "}
+            <span className="text-[#ff5900]">But does your business</span> have
+            a proper website?
           </motion.h1>
 
           {/* Subheadline */}
@@ -74,8 +74,8 @@ export function Hero() {
             variants={itemVariants}
             className="mx-auto mt-6 max-w-[640px] text-center text-[18px] leading-[1.6] tracking-[-0.01em] text-[#60646c] md:text-[20px]"
           >
-            Webbigan bantu kamu punya Landing Page atau Company Profile yang
-            proper. Identitas brand di luar Instagram dan Linktree.
+            Webbigan creates polished landing pages and company profiles that
+            give your brand a home beyond Instagram and Linktree.
           </motion.p>
 
           {/* CTAs */}
@@ -90,14 +90,14 @@ export function Hero() {
               size="lg"
             >
               <MessageCircle size={18} aria-hidden="true" />
-              Hubungi via WhatsApp
+              Chat on WhatsApp
             </Button>
             <Button
               href="#portfolio"
               variant="ghost"
               size="lg"
             >
-              Lihat Portfolio
+              View Portfolio
               <ArrowRight
                 size={16}
                 className="text-[#ff5900]"

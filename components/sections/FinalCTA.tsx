@@ -31,11 +31,11 @@ export function FinalCTA() {
         <AnimatedSection as="div">
           <div className="relative z-10 mx-auto max-w-3xl text-center">
             <h2 className="mb-4 text-3xl font-bold leading-tight tracking-tight md:text-5xl">
-              Siap punya rumah digital sendiri?
+              Ready to give your brand a digital home?
             </h2>
             <p className="mx-auto mb-10 max-w-2xl text-lg leading-relaxed text-[#b9bbc6] md:text-xl">
-              Chat langsung via WhatsApp. Gratis konsultasi, tidak ada
-              kewajiban lanjut.
+              Start with a free WhatsApp consultation. Tell us what you need,
+              with no obligation to continue.
             </p>
 
             <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -46,7 +46,7 @@ export function FinalCTA() {
                 className="inline-flex items-center gap-3 rounded-full bg-[#ff5900] px-8 py-4 font-bold text-[#000710] shadow-lg outline-none transition-[background-color,transform] duration-200 hover:scale-[1.03] hover:bg-white focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-[#000710]"
               >
                 <WhatsAppIcon size={20} />
-                Hubungi via WhatsApp
+                Chat on WhatsApp
               </a>
               <a
                 href={siteConfig.links.instagram}

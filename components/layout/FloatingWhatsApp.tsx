@@ -20,11 +20,11 @@ export function FloatingWhatsApp() {
       href={buildWhatsAppUrl()}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Hubungi Webbigan melalui WhatsApp"
+      aria-label="Contact Webbigan on WhatsApp"
       className="fixed bottom-4 right-4 z-[60] inline-flex min-h-12 items-center gap-2 rounded-full bg-[#000710] px-5 py-3 text-sm font-semibold text-white shadow-[0_12px_35px_-14px_rgba(0,7,16,0.75)] outline-none transition-[background-color,color,transform] duration-200 hover:-translate-y-0.5 hover:bg-[#ff5900] hover:text-[#000710] focus-visible:ring-2 focus-visible:ring-[#ff5900] focus-visible:ring-offset-4 md:bottom-6 md:right-6"
     >
       <WhatsAppIcon />
-      Hubungi kami
+      Contact us
     </a>
   );
 }

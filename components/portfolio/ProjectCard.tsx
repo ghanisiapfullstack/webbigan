@@ -16,7 +16,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
       href={project.projectUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`Buka project ${project.title}`}
+      aria-label={`Open ${project.title} project`}
       initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
@@ -30,7 +30,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
       <div className="relative aspect-[16/10] overflow-hidden bg-[#f3f3f7]">
         <Image
           src={project.image}
-          alt={`Tampilan website ${project.title}`}
+          alt={`${project.title} website preview`}
           fill
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
           sizes="(max-width: 767px) 100vw, 50vw"
@@ -55,7 +55,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
 
         <div className="mt-8 flex items-center justify-between border-t border-[#e7e7eb] pt-5">
           <span className="text-sm font-semibold text-[#000710]">
-            Lihat project
+            View project
           </span>
           <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#ff5900] text-[#000710] transition-transform duration-300 group-hover:rotate-45">
             <ArrowUpRight size={18} aria-hidden="true" />

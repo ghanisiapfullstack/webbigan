@@ -1,27 +1,27 @@
 export const faqItems = [
   {
-    question: "Berapa lama pengerjaan?",
+    question: "How long does a project take?",
     answer:
-      "Estimasi 7–14 hari tergantung paket dan kelengkapan aset yang kamu siapkan. Semakin lengkap referensi dan konten yang diberikan, semakin cepat prosesnya.",
+      "Most projects take 7–14 days, depending on the package and how complete your content and assets are. The more prepared the materials, the faster we can move.",
   },
   {
-    question: "Apa saja yang perlu saya siapkan?",
+    question: "What do I need to prepare?",
     answer:
-      "Logo (jika ada), teks atau copy untuk konten, foto atau gambar, dan referensi desain yang kamu suka. Kalau belum punya, kami bisa bantu diskusi.",
+      "Your logo, if available, along with website copy, photos, and design references you like. If you do not have everything yet, we can help you define what is needed.",
   },
   {
-    question: "Bisa request revisi?",
+    question: "Can I request revisions?",
     answer:
-      "Bisa. Sesuai jumlah revisi di paket yang dipilih (2x revisi). Kalau butuh lebih, ada biaya tambahan Rp200.000 per round.",
+      "Yes. Each package includes two revision rounds. Additional revisions are available for Rp 200,000 per round.",
   },
   {
-    question: "Saya cuma punya Instagram, bisa?",
+    question: "What if I only have Instagram?",
     answer:
-      "Bisa. Kami bantu kurasi konten dari feed Instagram kamu untuk dijadikan materi website. Tidak perlu siapkan semua dari nol.",
+      "That is completely fine. We can curate content from your Instagram feed and turn it into website-ready material, so you do not need to start from scratch.",
   },
   {
-    question: "Apakah sudah include domain & hosting?",
+    question: "Are domain and hosting included?",
     answer:
-      "Paket Standard dan Professional sudah include domain 1 tahun dan hosting, hosting bisa disediakan terpisah sesuai kebutuhan.",
+      "The Standard and Professional packages include one year of domain registration and hosting. Alternative hosting arrangements can also be discussed based on your needs.",
   },
 ];

@@ -33,7 +33,7 @@ export function Footer() {
             {/* Navigation */}
             <div>
               <p className="mb-4 text-[14px] font-semibold tracking-[-0.01em] text-white">
-                Navigasi
+                Navigation
               </p>
               <ul className="flex flex-col gap-3" role="list">
                 {navigation.map((item) => (
@@ -52,7 +52,7 @@ export function Footer() {
             {/* Contact */}
             <div>
               <p className="mb-4 text-[14px] font-semibold tracking-[-0.01em] text-white">
-                Terhubung
+                Connect
               </p>
               <ul className="flex flex-col gap-3" role="list">
                 <li>

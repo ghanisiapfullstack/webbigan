@@ -11,28 +11,28 @@ const steps = [
     title: "Chat With Me",
     badge: "WHATSAPP",
     description:
-      "Ceritakan bisnis dan kebutuhanmu lewat WhatsApp. Tidak perlu meeting — cukup chat.",
+      "Tell us about your business and what you need on WhatsApp. No meeting required. Just send a message.",
   },
   {
     number: "02",
     title: "Choose Your Scope",
-    badge: "TRANSPARAN",
+    badge: "TRANSPARENT",
     description:
-      "Landing Page atau Company Profile. Kita tentukan paket yang paling sesuai kebutuhanmu.",
+      "Choose a landing page or company profile package, then we define the scope that fits your goals.",
   },
   {
     number: "03",
     title: "Review & Refine",
-    badge: "2X REVISI",
+    badge: "2 REVISIONS",
     description:
-      "Saya kirim preview website. Kamu review, lalu kita revisi sesuai paket yang dipilih.",
+      "We send a website preview for your review, then refine it within the revision rounds included in your package.",
   },
   {
     number: "04",
     title: "Go Live",
     badge: "DONE!",
     description:
-      "Domain terhubung, SSL aktif, website siap dibagikan ke dunia.",
+      "Your domain is connected, SSL is active, and your website is ready to share with the world.",
   },
 ];
 
@@ -125,7 +125,7 @@ export function HowItWorks() {
     <section
       id="proses"
       className="border-t border-gray-100 bg-white text-[#000000]"
-      aria-label="Proses"
+      aria-label="Process"
     >
       <div className="mx-auto max-w-6xl px-6 py-24">
 
@@ -141,16 +141,16 @@ export function HowItWorks() {
           <div>
             <p className="mb-4 flex items-center gap-2 text-xs uppercase tracking-widest text-[#ff5900]">
               <span>○</span>
-              <span>Proses</span>
+              <span>Process</span>
             </p>
             <h2 className="text-5xl font-normal uppercase tracking-tight text-[#000000] md:text-6xl">
-              Dari Chat <br /> Sampai Live.
+              From First Chat <br /> to Launch.
             </h2>
           </div>
 
           {/* Right */}
           <p className="max-w-sm text-sm uppercase tracking-widest text-[#60646c] md:text-right">
-            Empat langkah. Tanpa meeting yang nggak perlu.
+            Four clear steps. No unnecessary meetings.
           </p>
         </motion.div>
 
@@ -189,7 +189,7 @@ export function HowItWorks() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm uppercase tracking-widest text-[#60646c] transition-colors hover:text-[#000000]"
           >
-            Mulai sekarang
+            Start a project
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </motion.div>

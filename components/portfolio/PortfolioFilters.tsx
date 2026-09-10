@@ -4,7 +4,7 @@ import type { ProjectType } from "@/data/projects";
 export type ProjectFilter = "all" | ProjectType;
 
 const filterOptions = [
-  { id: "all", label: "Semua project" },
+  { id: "all", label: "All projects" },
   { id: "Landing Page", label: "Landing Page" },
   { id: "Company Profile", label: "Company Profile" },
   { id: "Custom · Full-Stack", label: "Custom Development" },
@@ -22,7 +22,7 @@ export function PortfolioFilters({
   return (
     <div
       className="flex flex-wrap items-center gap-2"
-      aria-label="Filter tipe project"
+      aria-label="Filter projects by type"
     >
       {filterOptions.map((option) => (
         <button

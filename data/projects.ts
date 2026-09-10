@@ -17,7 +17,7 @@ export const projects: Project[] = [
     category: "Career · Productivity",
     type: "Custom · Full-Stack",
     description:
-      "Job application tracker berbasis visual board untuk menyimpan lamaran, memantau status, dan mengingatkan deadline atau follow-up dalam satu tempat.",
+      "A visual job application tracker for organizing opportunities, monitoring progress, and keeping deadlines and follow-ups in one place.",
     image: "/projects/jobbin.webp",
     projectUrl: "https://www.jobbin.site/",
   },
@@ -27,7 +27,7 @@ export const projects: Project[] = [
     category: "Architecture · Interior · Design & Build",
     type: "Company Profile",
     description:
-      "Studio arsitektur dan interior yang menghadirkan ruang bermakna dengan memadukan fungsi, karakter, dan estetika.",
+      "An architecture and interior studio creating meaningful spaces that balance function, character, and aesthetics.",
     image: "/projects/sabio-design.png",
     projectUrl: "https://sabio-design.com",
   },
@@ -37,7 +37,7 @@ export const projects: Project[] = [
     category: "F&B · Local Business",
     type: "Landing Page",
     description:
-      "Coffee shop lokal yang cuma andal Instagram, sekarang punya halaman untuk brand story, menu, dan lokasi.",
+      "A local coffee shop now has a dedicated home for its brand story, menu, and location beyond Instagram.",
     image: "/projects/tjangkir-kopi.webp",
     projectUrl: "https://tjangkir-kopi-app.vercel.app/",
   },
@@ -47,7 +47,7 @@ export const projects: Project[] = [
     category: "Creative Studio",
     type: "Company Profile",
     description:
-      "Konsep website portfolio untuk studio kreatif, dibangun sebagai eksplorasi frontend sekaligus materi outreach yang menampilkan karya secara lebih profesional.",
+      "A portfolio concept for a creative studio, designed as a frontend exploration and a polished way to present its work.",
     image: "/projects/creative-studio.webp",
     projectUrl: "https://creative-studio.ghanifabihaziq.workers.dev/",
   },
@@ -57,7 +57,7 @@ export const projects: Project[] = [
     category: "B2B · Product",
     type: "Landing Page",
     description:
-      "Produk punya login tapi tidak ada landing. Sekarang punya halaman yang jelasin value sebelum suruh login.",
+      "A product landing page that communicates the platform's value clearly before asking users to sign in.",
     image: "/projects/iadmin-notary.webp",
     projectUrl: "https://iadmin-notary-landingpages.vercel.app/",
   },
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     category: "Event · Platform",
     type: "Custom · Full-Stack",
     description:
-      "Pendaftaran manual via DM, sekarang punya platform daftar, bayar, login, dan dashboard peserta.",
+      "A complete event platform that replaces manual registration with sign-up, payment, login, and participant dashboards.",
     image: "/projects/burncup.webp",
     projectUrl: "https://www.burncup.com",
   },

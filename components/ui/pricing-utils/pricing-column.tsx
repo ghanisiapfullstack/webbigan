@@ -57,7 +57,7 @@ export function PricingColumn({
       className={cn(
         "relative flex flex-col rounded-[12px] bg-white p-8 cursor-pointer",
         "transition-all duration-300 ease-out",
-        // default — no shadow, mist border
+        // default: no shadow, mist border
         !selected && !isPopular && "border border-[#b9bbc6] hover:border-[#60646c] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(0,0,0,0.07)]",
         // popular default
         !selected && isPopular && "border-2 border-[#ff5900] shadow-[0_0_32px_rgba(255,89,0,0.08)] hover:-translate-y-0.5 hover:shadow-[0_8px_32px_rgba(255,89,0,0.14)]",
@@ -70,7 +70,7 @@ export function PricingColumn({
       {isPopular && (
         <div className="absolute -top-3.5 left-1/2 -translate-x-1/2">
           <span className="rounded-[6px] bg-[#ff5900] px-3 py-1 text-xs font-semibold text-[#000710]">
-            Paling Populer
+            Most Popular
           </span>
         </div>
       )}

@@ -16,39 +16,39 @@ import { AnimatedSection } from "@/components/ui/AnimatedSection";
 const benefits = [
   {
     icon: Link2,
-    title: "Bukan cuma link di bio",
+    title: "More than a bio link",
     description:
-      "Punya URL sendiri — brand kamu, bukan Linktree atau highlight Instagram.",
+      "Own a dedicated URL built around your brand, not a generic Linktree or Instagram highlight.",
   },
   {
     icon: LayoutTemplate,
-    title: "Feed tetap jalan",
+    title: "Your feed keeps working",
     description:
-      "Web melengkapi Instagram, bukan menggantikan. Dua kanal, satu identitas.",
+      "Your website complements Instagram instead of replacing it. Two channels, one identity.",
   },
   {
     icon: BadgeDollarSign,
-    title: "Affordable & jelas",
+    title: "Clear, accessible pricing",
     description:
-      "Paket transparan tanpa biaya tersembunyi — cocok untuk bisnis kecil dan kreator.",
+      "Transparent packages with no hidden fees, designed for small businesses and creators.",
   },
   {
     icon: Sparkles,
-    title: "Desain proper",
+    title: "Purposeful design",
     description:
-      "Tampilan modern dan mobile-friendly — bukan template jadul yang generik.",
+      "A modern, mobile-friendly experience shaped around your business, not a generic template.",
   },
   {
     icon: MessageCircle,
-    title: "Proses gampang",
+    title: "A straightforward process",
     description:
-      "Chat-first via WhatsApp — tidak perlu meeting panjang atau brief formal.",
+      "A WhatsApp-first workflow with no lengthy meetings or complicated formal brief.",
   },
   {
     icon: ShieldCheck,
-    title: "Bukti nyata",
+    title: "Real work, already live",
     description:
-      "4+ project live yang bisa kamu lihat langsung — bukan mockup atau konsep.",
+      "Explore real, working projects instead of mockups or unfinished concepts.",
   },
 ];
 
@@ -77,14 +77,14 @@ export function WhyWebbigan() {
     <section
       id="kenapa"
       className="border-t border-gray-100 bg-white py-24"
-      aria-label="Kenapa Webbigan"
+      aria-label="Why Webbigan"
     >
       <Container>
         <AnimatedSection as="div">
           <SectionHeading
-            eyebrow="Kenapa Webbigan?"
-            title="Website proper, proses yang manusiawi."
-            description="Bukan agency yang ribet, bukan freelancer yang ghosting."
+            eyebrow="Why Webbigan?"
+            title="A proper website, built through a human process."
+            description="No agency complexity. No disappearing freelancer."
           />
         </AnimatedSection>
 

@@ -5,41 +5,39 @@ import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { projects } from "@/data/projects";
 
 const stats = [
-  { value: `${projects.length}+`, label: "Project Selesai" },
-  { value: "2", label: "Layanan Utama" },
+  { value: `${projects.length}+`, label: "Projects Launched" },
+  { value: "2", label: "Core Services" },
   { value: "100%", label: "Custom Design · Mobile-first" },
 ];
 
 export function About() {
   return (
-    <section id="tentang" className="border-t border-gray-100 bg-white py-24" aria-label="Tentang Webbigan">
+    <section id="tentang" className="border-t border-gray-100 bg-white py-24" aria-label="About Webbigan">
       <Container>
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
           {/* Left Column - Text */}
           <AnimatedSection as="div">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.05em] text-[#ff5900]">
-              Tentang
+              About
             </p>
             <h2 className="text-4xl font-normal uppercase tracking-tight text-[#000000] md:text-5xl">
-              Tentang Webbigan.
+              About Webbigan.
             </h2>
             <div className="mt-6 space-y-4 text-[16px] leading-relaxed tracking-[-0.01em] text-gray-600">
               <p>
-                Webbigan didirikan untuk membantu bisnis dan kreator yang
-                kontennya sudah bagus di sosmed, tapi belum punya identitas
-                digital yang proper.
+                Webbigan helps businesses and creators turn a strong social
+                presence into a digital identity they truly own.
               </p>
               <p>
-                Dari coffee shop lokal sampai studio kreatif, kami bantu kamu
-                punya Landing Page atau Company Profile yang affordable dan siap
-                pakai.
+                From local coffee shops to creative studios, we build
+                affordable, ready-to-launch landing pages and company profiles.
               </p>
             </div>
             <Link
               href="/portfolio"
               className="mt-6 inline-flex items-center gap-2 rounded-[10px] border border-[#ff5900] bg-[#ff5900] px-5 py-2.5 text-[14px] font-semibold text-[#000710] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#000710] hover:text-white hover:shadow-md"
             >
-              Lihat semua project
+              View all projects
               <ArrowRight size={14} aria-hidden="true" />
             </Link>
           </AnimatedSection>

@@ -18,12 +18,12 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: "Webbigan | Identitas Digital di Luar Sosmed",
+  title: "Webbigan | A Digital Home Beyond Social Media",
   description:
-    "Landing Page & Company Profile affordable untuk bisnis dan kreator. Punya website proper, bukan cuma link di bio.",
+    "Affordable landing pages and company profiles for businesses and creators who need a proper digital home beyond social media.",
   openGraph: {
     title: "Webbigan",
-    description: "Identitas digital di luar sosmed.",
+    description: "A digital home beyond social media.",
     url: "https://webbigan.com",
     siteName: "Webbigan",
     type: "website",
@@ -40,7 +40,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" className={`${inter.variable} ${syne.variable}`}>
+    <html lang="en" className={`${inter.variable} ${syne.variable}`}>
       <body className="font-sans antialiased">
         {children}
         <FloatingWhatsApp />

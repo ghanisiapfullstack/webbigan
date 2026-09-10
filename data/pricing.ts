@@ -30,7 +30,7 @@ export const pricingTiers: PricingTier[] = [
     subtitle: "Landing Pages",
     price: "Rp 1.500.000",
     description:
-      "Cocok untuk business / studio yang membutuhkan Landing Pages  profesional dengan scope yang tetap efisien.",
+      "For businesses and studios that need a professional landing page with a focused, efficient scope.",
     features: [
       { text: "Custom UI/UX" },
       { text: "Responsive desktop & mobile" },
@@ -39,15 +39,15 @@ export const pricingTiers: PricingTier[] = [
       { text: "WhatsApp integration" },
       { text: "Instagram / Maps integration" },
       { text: "Deployment & SSL" },
-      { text: "Domain 1 tahun" },
-      { text: "2x revision" },
+      { text: "One year of domain registration" },
+      { text: "2 revision rounds" },
     ],
     specialNotes: [
-      "Domain & hosting termasuk selama 1 tahun. Renewal tahun berikutnya mengikuti biaya provider.",
+      "Domain and hosting are included for one year. Renewal follows the provider's current rates.",
     ],
-    ctaLabel: "Mulai dengan Standard",
+    ctaLabel: "Choose Standard",
     ctaMessage:
-      "Halo Webbigan, saya tertarik paket Standard (Rp 1.500.000). Bisnis saya di bidang ___. Bisa konsultasi?",
+      "Hi Webbigan, I'm interested in the Standard package (Rp 1,500,000). My business is in ___. Can we discuss it?",
   },
   {
     id: "professional",
@@ -56,7 +56,7 @@ export const pricingTiers: PricingTier[] = [
     price: "Rp 2.000.000",
     popular: true,
     description:
-      "Cocok untuk brand / studio yang membutuhkan website dengan visual storytelling dan presentation yang lebih polished.",
+      "For brands and studios that need a more polished website with stronger visual storytelling and presentation.",
     features: [
       { text: "Custom UI/UX & visual direction" },
       { text: "Responsive desktop, tablet & mobile" },
@@ -67,40 +67,40 @@ export const pricingTiers: PricingTier[] = [
       { text: "WhatsApp integration" },
       { text: "Instagram / social media integration" },
       { text: "Google Maps integration" },
-      { text: "Domain 1 tahun" },
-      { text: "5 - 7 Pages" },
-      { text: "SSL / HTTPS & Deployment" },
+      { text: "One year of domain registration" },
+      { text: "5–7 pages" },
+      { text: "SSL / HTTPS and deployment" },
       {
         text: "Basic business email setup",
         note: "Email provider and mailbox requirements are discussed based on client needs.",
       },
-      { text: "2x revision" },
+      { text: "2 revision rounds" },
     ],
     specialNotes: [
-      "Domain & hosting termasuk selama 1 tahun. Renewal tahun berikutnya mengikuti biaya provider.",
+      "Domain and hosting are included for one year. Renewal follows the provider's current rates.",
     ],
-    ctaLabel: "Mulai dengan Professional",
+    ctaLabel: "Choose Professional",
     ctaMessage:
-      "Halo Webbigan, saya tertarik paket Professional (Rp 2.000.000). Bisnis saya di bidang ___. Bisa konsultasi?",
+      "Hi Webbigan, I'm interested in the Professional package (Rp 2,000,000). My business is in ___. Can we discuss it?",
   },
 ];
 
 export const additionalFees: AdditionalFee[] = [
   {
-    label: "Extra Revisi",
+    label: "Extra Revision",
     price: "Rp 200.000 / round",
   },
   {
     label: "Visual Curation",
     price: "Rp 250.000 / 5 photos",
-    note: "Visual / Image Assets(Semisal mau nambah portfolio) Rp. 50.000 per portfolio",
+    note: "Additional visual assets for portfolio entries are Rp 50,000 per item.",
   },
     {
     label: "Additional Pages",
-    price: "Rp 300.000 /pages",
-    note: "Nambah halaman tambahan di luar scope awal (misal: halaman blog, halaman produk, dsb).",
+    price: "Rp 300.000 / page",
+    note: "Additional pages outside the original scope, such as a blog or product page.",
   },
 ];
 
 export const pricingNote =
-  "Domain & hosting termasuk selama 1 tahun. Renewal tahun berikutnya mengikuti biaya provider. Jika ada penambahan di luar jatah revisi atau scope awal, akan dikenakan biaya tambahan di atas.";
+  "Domain and hosting are included for one year. Renewal follows the provider's current rates. Work beyond the included revision rounds or original scope is billed separately at the rates below.";

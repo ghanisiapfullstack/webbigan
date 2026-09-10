@@ -93,7 +93,7 @@ export function FAQ() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16">
 
-          {/* Left Column — Header + Support Card */}
+          {/* Left Column: Header + Support Card */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -106,20 +106,20 @@ export function FAQ() {
               FAQ
             </p>
             <h2 className="mb-4 text-4xl font-normal uppercase tracking-tight text-[#000000] md:text-5xl">
-              Pertanyaan yang sering ditanya.
+              Questions, answered.
             </h2>
             <p className="mb-10 text-base text-gray-500">
-              Temukan jawaban cepat seputar layanan, proses pembuatan, dan
-              revisi di Webbigan.
+              Find clear answers about our services, process, and revision
+              policy.
             </p>
 
             {/* Support Card */}
             <div className="max-w-sm rounded-3xl border border-slate-200/60 bg-slate-100/70 p-6 md:p-8">
               <p className="mb-1 text-lg font-bold text-gray-900">
-                Masih punya pertanyaan?
+                Still have a question?
               </p>
               <p className="mb-6 text-sm text-gray-500">
-                Konsultasi langsung via WhatsApp, tim kami siap bantu.
+                Talk to us directly on WhatsApp. We are happy to help.
               </p>
               <a
                 href={buildWhatsAppUrl()}
@@ -133,7 +133,7 @@ export function FAQ() {
             </div>
           </motion.div>
 
-          {/* Right Column — Accordion */}
+          {/* Right Column: Accordion */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}

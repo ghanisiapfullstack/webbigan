@@ -1,14 +1,14 @@
 export const siteConfig = {
   name: "Webbigan",
-  tagline: "Identitas digital di luar sosmed.",
+  tagline: "A digital home beyond social media.",
   description:
-    "Landing Page & Company Profile affordable untuk bisnis dan kreator.",
+    "Affordable landing pages and company profiles for businesses and creators.",
   url: "https://webbigan.com",
   whatsapp: {
     number: "6282177818767",
     display: "+62-821-7781-8767",
     defaultMessage:
-      "Halo Webbigan, saya tertarik buat Landing Page / Company Profile. Bisnis saya di bidang ___. Bisa konsultasi?",
+      "Hi Webbigan, I'm interested in a landing page or company profile website. My business is in ___. Can we discuss it?",
   },
   links: {
     instagram: "https://www.instagram.com/webbiganstudio/",
